@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Navbar Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <!-- ============== TOP NAVBAR ============== -->
+
+        <div class="navbar">
+
+            <!-- LOGO -->
+
+            <div class="amazon-logo">
+      amazon
+    </div>
+
+            <!-- LOCATION -->
+
+            <div class="nav-location border">
+
+                <p class="small-text">Deliver to</p>
+
+                <div class="location-box">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <h4>Pakistan</h4>
+
+                </div>
+
+            </div>
+
+            <!-- SEARCH -->
+
+            <div class="nav-search">
+
+                <!-- CATEGORY -->
+
+                <div class="search-category" id="categoryBtn">
+
+                    <span id="selectedCategory">All</span>
+
+                    <i class="fa-solid fa-caret-down"></i>
+
+                    <ul class="dropdown-menu" id="categoryMenu">
+
+                        <li>All Departments</li>
+                        <li>Arts & Crafts</li>
+                        <li>Automotive</li>
+                        <li>Baby</li>
+                        <li>Beauty</li>
+                        <li>Books</li>
+                        <li>Computers</li>
+                        <li>Deals</li>
+                        <li>Electronics</li>
+                        <li>Fashion</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- INPUT -->
+
+                <input type="text" placeholder="Search Amazon">
+
+                <!-- SEARCH BUTTON -->
+
+                <button>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+            <!-- LANGUAGE -->
+
+            <div class="nav-language border" id="langBtn">
+
+                <img src="https://flagcdn.com/us.svg">
+
+                <span id="selectedLang">EN</span>
+
+                <i class="fa-solid fa-caret-down"></i>
+
+                <ul class="lang-menu" id="langMenu">
+
+                    <li>EN - English</li>
+                    <li>UR - Urdu</li>
+                    <li>FR - French</li>
+                    <li>ES - Spanish</li>
+                    <li>AR - Arabic</li>
+                    <li>DE - German</li>
+                    <li>IT - Italian</li>
+
+                </ul>
+
+            </div>
+
+            <!-- ACCOUNT -->
+
+            <div class="nav-signin border" id="accountBtn">
+
+                <p class="small-text">Hello, sign in</p>
+
+                <h4>
+                    Account & Lists
+                    <i class="fa-solid fa-caret-down"></i>
+                </h4>
+
+                <ul class="account-menu" id="accountMenu">
+
+                    <li>Your Account</li>
+                    <li>Your Orders</li>
+                    <li>Your Wishlist</li>
+                    <li>Login</li>
+
+                </ul>
+
+            </div>
+
+            <!-- RETURNS -->
+
+            <div class="nav-returns border">
+
+                <p class="small-text">Returns</p>
+
+                <h4>& Orders</h4>
+
+            </div>
+
+            <!-- CART -->
+
+            <div class="nav-cart border">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <h4>Cart</h4>
+
+            </div>
+
+        </div>
+
+        <!-- ================= SECOND NAVBAR ================= -->
+
+        <div class="sub-navbar">
+
+            <div class="menu border" id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+                <h4>All</h4>
+
+                <ul class="menu-dropdown" id="menuDropdown">
+
+                    <li>Prime Video</li>
+                    <li>Amazon Music</li>
+                    <li>Gaming</li>
+                    <li>Electronics</li>
+                    <li>Fashion</li>
+                    <li>Home</li>
+                    <li>Books</li>
+
+                </ul>
+
+            </div>
+
+            <p class="border">Today's Deals</p>
+
+            <p class="border">Customer Service</p>
+
+            <p class="border">Registry</p>
+
+            <p class="border">Gift Cards</p>
+
+            <p class="border">Sell</p>
+
+        </div>
+
+    </header>
+    
+
+    <!-- HERO BANNER -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Save on gifts <br> for Dad</h1>
+        </div>
+
+        
+        <img class="hero-right" src="./img/image.png">
+
+    </section>
+
+    <!-- 4 BOXES -->
+
+    <section class="main-grid">
+
+        <!-- BOX 1 -->
+
+        <div class="card">
+
+            <h2>Get your game on</h2>
+
+            <div class="single-img">
+                <img src="./img/image copy 3.png">
+            </div>
+
+            <a href="#">Shop gaming</a>
+
+        </div>
+
+        <!-- BOX 2 -->
+
+        <div class="card">
+
+            <h2>New home arrivals under $50</h2>
+
+            <div class="grid-4">
+
+                <div class="mini-box">
+                    <img src="./img/image copy 4.png">
+                    <p>Kitchen & Dining</p>
+                </div>
+
+                <div class="mini-box">
+                    <img src="./img/image copy 5.png">
+                    <p>Home Improvement</p>
+                </div>
+
+                <div class="mini-box">
+                    <img src="./img/image copy 6.png">
+                    <p>Decor</p>
+                </div>
+
+                <div class="mini-box">
+                    <img src="./img/image copy 7.png">
+                    <p>Bedding & Bath</p>
+                </div>
+
+            </div>
+
+            <a href="#">Shop the latest from Home</a>
+
+        </div>
+
+        <!-- BOX 3 -->
+
+        <div class="card">
+
+            <h2>Shop Fashion for less</h2>
+
+            <div class="grid-4">
+
+                <div class="mini-box">
+                    <img src="./img/image copy 8.png">
+                    <p>Jeans under $50</p>
+                </div>
+
+                <div class="mini-box">
+                    <img src="./img/image copy 9.png">
+                    <p>Tops under $25</p>
+                </div>
+
+                <div class="mini-box">
+                    <img src="./img/image copy 10.png">
+                    <p>Dresses under $30</p>
+                </div>
+
+                <div class="mini-box">
+                    <img src="./img/image copy 11.png">
+                    <p>Shoes under $50</p>
+                </div>
+
+            </div>
+
+            <a href="#">See all deals</a>
+
+        </div>
+
+        <!-- BOX 4 -->
+
+        <div class="card">
+
+            <h2>Top categories in Kitchen appliances</h2>
+
+            <div class="top-img">
+                <img src="./img/image copy 12.png">
+                <span>Cooker</span>
+            </div>
+
+            <div class="bottom-grid">
+
+                <div>
+                    <img src="./img/image copy 13.png">
+                    <p>Coffee</p>
+                </div>
+
+                <div>
+                    <img src="./img/image copy 14.png">
+                    <p>Pots and...</p>
+                </div>
+
+                <div>
+                    <img src="./img/image copy 15.png">
+                    <p>Kettles</p>
+                </div>
+
+            </div>
+
+            <a href="#">Explore all products in Kitchen</a>
+
+        </div>
+
+    </section>
+
+    <!-- SLIDER 1 -->
+
+    <section class="slider-section">
+
+        <h2>Best Sellers in Clothing, Shoes & Jewelry</h2>
+
+        <button class="arrow left" id="left1">&#10094;</button>
+
+        <div class="slider" id="slider1">
+
+            <div class="slide">
+                <img src="./img/image copy 16.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 17.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 18.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 19.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 20.png">
+            </div>
+            <div class="slide">
+                <img src="./img/image copy 21.png">
+            </div>
+            <div class="slide">
+                <img src="./img/image copy 22.png">
+            </div>
+           
+            
+
+        </div>
+
+        <button class="arrow right" id="right1">&#10095;</button>
+
+    </section>
+
+    <!-- SLIDER 2 -->
+
+    <section class="slider-section">
+
+        <h2>Popular products in Beauty internationally</h2>
+
+        <button class="arrow left" id="left2">&#10094;</button>
+
+        <div class="slider" id="slider2">
+
+            <div class="slide">
+                <img src="./img/image copy 23.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 24.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 25.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 26.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 27.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 28.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 29.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 30.png">
+            </div>
+
+        </div>
+
+        <button class="arrow right" id="right2">&#10095;</button>
+
+    </section>
+     <section class="cards-container">
+
+        <!-- CARD 1 -->
+
+        <div class="card">
+
+            <h2>Gaming merchandise</h2>
+
+            <div class="grid">
+
+                <div class="item">
+                    <img src="./img/image copy 31.png">
+                    <p>Apparel</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 32.png">
+                    <p>Hats</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 33.png">
+                    <p>Action figures</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 34.png">
+                    <p>Mugs</p>
+                </div>
+
+            </div>
+
+            <a href="#">See more</a>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+
+            <h2>Most-loved travel essentials</h2>
+
+            <div class="grid">
+
+                <div class="item">
+                    <img src="./img/image copy 35.png">
+                    <p>Backpacks</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 36.png">
+                    <p>Suitcases</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 37.png">
+                    <p>Accessories</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 38.png">
+                    <p>Handbags</p>
+                </div>
+
+            </div>
+
+            <a href="#">Discover more</a>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+
+            <h2>Have more fun with family</h2>
+
+            <div class="grid">
+
+                <div class="item">
+                    <img src="./img/image copy 39.png">
+                    <p>Outdoor Play Sets</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 40.png">
+                    <p>Learning Toys</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 41.png">
+                    <p>Action Figures</p>
+                </div>
+
+                <div class="item">
+                    <img src="./img/image copy 42.png">
+                    <p>Pretend Play Toys</p>
+                </div>
+
+            </div>
+
+            <a href="#">See more</a>
+
+        </div>
+
+        <!-- CARD 4 -->
+
+        <div class="card">
+
+            <h2>Gear up to get fit</h2>
+
+            <div class="grid">
+
+                <div class="item yellow">
+                    <img src="./img/image copy 43.png">
+                    <p>Clothing</p>
+                </div>
+
+                <div class="item yellow">
+                    <img src="./img/image copy 44.png">
+                    <p>Trackers</p>
+                </div>
+
+                <div class="item yellow">
+                    <img src="./img/image copy 45.png">
+                    <p>Equipment</p>
+                </div>
+
+                <div class="item yellow">
+                    <img src="./img/image copy 46.png">
+                    <p>Deals</p>
+                </div>
+
+            </div>
+
+            <a href="#">Discover more</a>
+
+        </div>
+
+    </section>
+    <!-- AMAZON STYLE SLIDER -->
+
+<!-- SLIDER 2 -->
+
+    <section class="slider-section">
+
+        <h2>Popular products in Beauty internationally</h2>
+
+        <button class="arrow left" id="left2">&#10094;</button>
+
+        <div class="slider" id="slider2">
+
+            <div class="slide">
+                <img src="./img/image copy 47.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 48.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 49.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 50.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 51.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 52.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 53.png">
+            </div>
+        <button class="arrow right" id="right2">&#10095;</button>
+
+    </section>
+     <section class="cards-container">
+
+        <!-- RIGHT BUTTON -->
+
+        <button class="zx-slide-btn zx-next-btn">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SLIDER 3 -->
+
+    <section class="slider-section">
+
+        <h2>Popular products in Beauty internationally</h2>
+
+        <button class="arrow left" id="left2">&#10094;</button>
+
+        <div class="slider" id="slider2">
+
+            <div class="slide">
+                <img src="./img/image copy 54.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 55.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 56.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 57.png">
+            </div>
+
+            <div class="slide">
+                <img src="./img/image copy 58.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 59.png">
+            </div>
+             <div class="slide">
+                <img src="./img/image copy 60.png">
+            </div>
+        <button class="arrow right" id="right2">&#10095;</button>
+
+    </section>
+     <section class="cards-container">
+      
+
+        <!-- RIGHT BUTTON -->
+
+        <button class="sp-slide-btn sp-next-btn">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+<!-- AMAZON 4 BOX SECTION -->
+
+<section class="axz-main-wrap">
+
+    <!-- BOX 1 -->
+
+    <div class="axz-box-card">
+
+        <h2 class="axz-box-title">
+            Level up your beauty routine
+        </h2>
+
+        <div class="axz-grid-box">
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 61.png">
+                <p>Makeup</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 62.png">
+                <p>Brushes</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 63.png">
+                <p>Sponges</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 64.png">
+                <p>Mirrors</p>
+            </div>
+
+        </div>
+
+        <a href="#" class="axz-link-btn">
+            See more
+        </a>
+
+    </div>
+
+    <!-- BOX 2 -->
+
+    <div class="axz-box-card">
+
+        <h2 class="axz-box-title">
+            Most-loved watches
+        </h2>
+
+        <div class="axz-grid-box">
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 65.png">
+                <p>Women</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 66.png">
+                <p>Men</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 67.png">
+                <p>Girls</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 68.png">
+                <p>Boys</p>
+            </div>
+
+        </div>
+<br> <br>
+        <a href="#" class="axz-link-btn">
+            Discover more
+        </a>
+
+    </div>
+
+    <!-- BOX 3 -->
+
+    <div class="axz-box-card">
+
+        <h2 class="axz-box-title">
+            Level up your PC here
+        </h2>
+
+        <div class="axz-grid-box">
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 69.png">
+                <p>Laptops</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 70.png">
+                <p>PCs</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 71.png">
+                <p>Hard Drives</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 72.png">
+                <p>Monitors</p>
+            </div>
+
+        </div>
+<br> <br>
+        <a href="#" class="axz-link-btn">
+            Discover more
+        </a>
+
+    </div>
+
+    <!-- BOX 4 -->
+
+    <div class="axz-box-card">
+
+        <h2 class="axz-box-title">
+            Deals on top categories
+        </h2>
+
+        <div class="axz-grid-box">
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 73.png">
+                <p>Books</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 74.png">
+                <p>Fashion</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 75.png">
+                <p>PC</p>
+            </div>
+
+            <div class="axz-grid-item">
+                <img src="./img/image copy 76.png">
+                <p>Beauty</p>
+            </div>
+
+        </div>
+<br> <br>
+        <a href="#" class="axz-link-btn">
+            Discover more
+        </a>
+
+    </div>
+
+</section>
+<section class="amazon-slider-sec-z">
+
+    <h2 class="slider-title-z">
+        Popular products in Wireless internationally
+    </h2>
+
+    <button id="slideLeftZ" class="slide-btn-z">
+        &#10094;
+    </button>
+
+    <div id="sliderTrackZ" class="slider-track-z">
+
+        <div class="product-box-z">
+            <img src="./img/image copy 77.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 78.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 79.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 80.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 81.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 82.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 83.png">
+        </div>
+
+        <div class="product-box-z">
+            <img src="./img/image copy 84.png">
+        </div>
+
+    </div>
+
+    <button id="slideRightZ" class="slide-btn-z right-z">
+        &#10095;
+    </button>
+
+</section>
+<section class="amazon-grid-wrapper">
+
+  <!-- CARD 1 -->
+  <div class="amazon-grid-card">
+
+    <h2 class="amazon-grid-title">
+      Level up your gaming
+    </h2>
+
+    <div class="amazon-grid-items">
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 85.png" alt="">
+        <p>PC gaming</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 86.png" alt="">
+        <p>Xbox</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 87.png" alt="">
+        <p>PlayStation</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 88.png" alt="">
+        <p>Nintendo Switch</p>
+      </div>
+
+    </div>
+
+    <a href="#" class="amazon-grid-link">
+      Shop the latest in gaming
+    </a>
+
+  </div>
+
+
+  <!-- CARD 2 -->
+  <div class="amazon-grid-card">
+
+    <h2 class="amazon-grid-title">
+      Finds for Home
+    </h2>
+
+    <div class="amazon-grid-items">
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 89.png" alt="">
+        <p>Kitchen</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 90.png" alt="">
+        <p>Home Decor</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 91.png" alt="">
+        <p>Dining</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 92.png" alt="">
+        <p>Smart Home</p>
+      </div>
+
+    </div>
+
+    <a href="#" class="amazon-grid-link">
+      See more
+    </a>
+
+  </div>
+
+
+  <!-- CARD 3 -->
+  <div class="amazon-grid-card">
+
+    <h2 class="amazon-grid-title">
+      Upgrade on Tech
+    </h2>
+
+    <div class="amazon-grid-items">
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 93.png" alt="">
+        <p>PC</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 94.png" alt="">
+        <p>Wireless</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 95.png" alt="">
+        <p>Software</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 96.png" alt="">
+        <p>Home entertainment</p>
+      </div>
+
+    </div>
+
+    <a href="#" class="amazon-grid-link">
+      Shop all tech deals
+    </a>
+
+  </div>
+
+
+  <!-- CARD 4 -->
+  <div class="amazon-grid-card">
+
+    <h2 class="amazon-grid-title">
+      Wireless Tech
+    </h2>
+
+    <div class="amazon-grid-items">
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 97.png" alt="">
+        <p>Smartphones</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 98.png" alt="">
+        <p>Watches</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 99.png" alt="">
+        <p>Headphones</p>
+      </div>
+
+      <div class="amazon-grid-box">
+        <img src="./img/image copy 100.png" alt="">
+        <p>Tablets</p>
+      </div>
+
+    </div>
+
+    <a href="#" class="amazon-grid-link">
+      Discover more
+    </a>
+
+  </div>
+
+</section>
+<section class="amazon-home-slider-section">
+
+  <button class="amazon-home-arrow amazon-home-left">
+    ❮
+  </button>
+
+  <button class="amazon-home-arrow amazon-home-right">
+    ❯
+  </button>
+
+  <h2 class="amazon-home-heading">
+    International top sellers in Home
+  </h2>
+
+  <div class="amazon-home-slider-track">
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 101.png" alt="">
+    </div>
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 102.png" alt="">
+    </div>
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 103.png" alt="">
+    </div>
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 104.png" alt="">
+    </div>
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 105.png" alt="">
+    </div>
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 106.png" alt="">
+    </div>
+
+    <div class="amazon-home-item">
+      <img src="./img/image copy 107.png" alt="">
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- SIGN IN SECTION -->
+
+<section class="amazon-signin-section">
+
+  <div class="amazon-signin-box">
+
+    <h2>
+      See personalized recommendations
+    </h2>
+
+    <button>
+      Sign in
+    </button>
+
+    <p>
+      New customer?
+      <a href="#">
+        Start here.
+      </a>
+    </p>
+
+  </div>
+
+</section>
+<footer class="amazon-footer">
+
+  <!-- BACK TO TOP -->
+
+  <div class="amazon-back-top">
+    <a href="#">
+      Back to top
+    </a>
+  </div>
+<div class="footerbg">
+  <!-- FOOTER LINKS -->
+
+  <div class="amazon-footer-links">
+
+    <!-- COLUMN 1 -->
+
+    <div class="amazon-footer-column">
+
+      <h3>Get to Know Us</h3>
+
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">About Amazon</a>
+      <a href="#">Investor Relations</a>
+      <a href="#">Amazon Devices</a>
+      <a href="#">Amazon Science</a>
+
+    </div>
+
+
+    <!-- COLUMN 2 -->
+
+    <div class="amazon-footer-column">
+
+      <h3>Make Money with Us</h3>
+
+      <a href="#">Sell products on Amazon</a>
+      <a href="#">Sell on Amazon Business</a>
+      <a href="#">Sell apps on Amazon</a>
+      <a href="#">Become an Affiliate</a>
+      <a href="#">Advertise Your Products</a>
+      <a href="#">Self-Publish with Us</a>
+      <a href="#">Host an Amazon Hub</a>
+      <a href="#">› See More Make Money with Us</a>
+
+    </div>
+
+
+    <!-- COLUMN 3 -->
+
+    <div class="amazon-footer-column">
+
+      <h3>Amazon Payment Products</h3>
+
+      <a href="#">Amazon Business Card</a>
+      <a href="#">Shop with Points</a>
+      <a href="#">Reload Your Balance</a>
+      <a href="#">Amazon Currency Converter</a>
+
+    </div>
+
+
+    <!-- COLUMN 4 -->
+
+    <div class="amazon-footer-column">
+
+      <h3>Let Us Help You</h3>
+
+      <a href="#">Amazon and COVID-19</a>
+      <a href="#">Your Account</a>
+      <a href="#">Your Orders</a>
+      <a href="#">Shipping Rates & Policies</a>
+      <a href="#">Returns & Replacements</a>
+      <a href="#">Manage Your Content and Devices</a>
+      <a href="#">Help</a>
+
+    </div>
+
+  </div>
+
+
+  <!-- FOOTER BOTTOM -->
+
+  <div class="amazon-footer-bottom">
+
+    <!-- LOGO -->
+
+    <div class="amazon-footer-logo">
+      amazon
+    </div>
+
+
+    <!-- BUTTONS -->
+
+    <div class="amazon-footer-buttons">
+
+      <button>🌐 English</button>
+
+      <button>PKR - Pakistani Rupee</button>
+
+      <button>🇺🇸 United States</button>
+
+    </div>
+
+  </div>
+</div>
+</footer>
+<footer class="amazon-last-footer">
+
+  <div class="amazon-last-footer-wrapper">
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>Amazon Music</span>
+        Stream millions <br>
+        of songs
+      </a>
+
+      <a href="#">
+        <span>Amazon Business</span>
+        Everything For <br>
+        Your Business
+      </a>
+
+      <a href="#">
+        <span>IMDbPro</span>
+        Get Info <br>
+        Entertainment <br>
+        Professionals Need
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>Amazon Ads</span>
+        Reach customers <br>
+        wherever they <br>
+        spend their time
+      </a>
+
+      <a href="#">
+        <span>AmazonGlobal</span>
+        Ship Orders <br>
+        Internationally
+      </a>
+
+      <a href="#">
+        <span>Kindle Direct Publishing</span>
+        Indie Digital & <br>
+        Print Publishing <br>
+        Made Easy
+      </a>
+
+      <a href="#">
+        <span>eero WiFi</span>
+        Stream 4K Video <br>
+        in Every Room
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>6pm</span>
+        Score deals <br>
+        on fashion brands
+      </a>
+
+      <a href="#">
+        <span>Amazon Web Services</span>
+        Scalable Cloud <br>
+        Computing <br>
+        Services
+      </a>
+
+      <a href="#">
+        <span>Prime Video Direct</span>
+        Video Distribution <br>
+        Made Easy
+      </a>
+
+      <a href="#">
+        <span>Blink</span>
+        Smart Security <br>
+        for Every Home
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>AbeBooks</span>
+        Books, art <br>
+        & collectibles
+      </a>
+
+      <a href="#">
+        <span>Audible</span>
+        Listen to Books & <br>
+        Original Audio <br>
+        Performances
+      </a>
+
+      <a href="#">
+        <span>Shopbop</span>
+        Designer <br>
+        Fashion Brands
+      </a>
+
+      <a href="#">
+        <span>Neighbors App</span>
+        Real-Time Crime <br>
+        & Safety Alerts
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>ACX</span>
+        Audiobook <br>
+        Publishing <br>
+        Made Easy
+      </a>
+
+      <a href="#">
+        <span>Box Office Mojo</span>
+        Find Movie <br>
+        Box Office Data
+      </a>
+
+      <a href="#">
+        <span>Woot!</span>
+        Deals and <br>
+        Shenanigans
+      </a>
+
+      <a href="#">
+        <span>PillPack</span>
+        Pharmacy <br>
+        Simplified
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>Sell on Amazon</span>
+        Start a Selling <br>
+        Account
+      </a>
+
+      <a href="#">
+        <span>Goodreads</span>
+        Book reviews <br>
+        & recommendations
+      </a>
+
+      <a href="#">
+        <span>Zappos</span>
+        Shoes & <br>
+        Clothing
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN -->
+
+    <div class="amazon-last-footer-column">
+
+      <a href="#">
+        <span>Veeqo</span>
+        Shipping Software <br>
+        Inventory <br>
+        Management
+      </a>
+
+      <a href="#">
+        <span>IMDb</span>
+        Movies, TV <br>
+        & Celebrities
+      </a>
+
+      <a href="#">
+        <span>Ring</span>
+        Smart Home <br>
+        Security Systems
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <!-- BOTTOM -->
+
+  <div class="amazon-footer-bottom-links">
+
+    <div class="amazon-footer-policy-links">
+
+      <a href="#">Conditions of Use</a>
+
+      <a href="#">Privacy Notice</a>
+
+      <a href="#">Consumer Health Data Privacy Disclosure</a>
+
+      <a href="#">
+        Your Ads Privacy Choices
+      </a>
+
+    </div>
+
+    <p>
+      © 1996-2026, Amazon.com, Inc. or its affiliates
+    </p>
+
+  </div>
+
+</footer>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
